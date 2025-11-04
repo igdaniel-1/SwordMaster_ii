@@ -7,7 +7,7 @@
 npx live-server
 ```
 
-3. Navigate to http://127.0.0.1:8080/ in your browser.
+3. Navigate to localhost:8080 in your browser.
 4. Click 'Play', and enjoy :)
 
 ## Styling Guide
